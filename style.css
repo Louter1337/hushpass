@@ -1,0 +1,46 @@
+/* Hushpass pages: the app's warm palette, light and dark. */
+:root {
+  --bg: #FAF6F1; --surface: #FFFFFF; --sunken: #F2ECE4; --line: #EAE2D8;
+  --text: #2A241D; --muted: #7A6F63; --accent: #C85F3B; --loud: #B42328;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17140F; --surface: #221E18; --sunken: #2B261F; --line: #3A332A;
+    --text: #F5EFE7; --muted: #B3A898; --accent: #F08F6A; --loud: #FF8A8D;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+header.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header.brand a { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; }
+.logo {
+  width: 40px; height: 40px; border-radius: 11px; background: var(--accent);
+  display: grid; place-items: center; color: var(--bg); font-weight: 800; font-size: 18px;
+}
+.brand-name { font: 700 19px/1.2 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; }
+h1, h2 { font-family: ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; line-height: 1.2; }
+h1 { font-size: clamp(26px, 7.5vw, 34px); margin: 0 0 8px; overflow-wrap: anywhere; hyphens: auto; }
+h2 { font-size: 22px; margin: 36px 0 10px; }
+.date { color: var(--muted); margin: 0 0 24px; }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 22px; }
+a { color: var(--accent); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; margin: 20px 0; }
+.card ul { margin: 0; }
+.links { display: grid; gap: 12px; margin-top: 28px; }
+.links a {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+  padding: 16px 18px; color: var(--text); text-decoration: none; font-weight: 600;
+}
+.links a span { color: var(--muted); font-weight: 400; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p, details ol, details ul { margin-top: 10px; }
+footer { color: var(--muted); font-size: 14px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; }
