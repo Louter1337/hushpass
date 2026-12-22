@@ -14,7 +14,7 @@
 <main>
   <header class="brand"><a href="../../"><img class="logo" src="../../icon.svg" alt=""><div class="brand-name">Hushpass</div></a></header>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 29 November 2026, updated 17 December 2026</p>
+  <p class="date">Effective 29 November 2026, updated 22 December 2026</p>
 
   <p>Hushpass helps you not miss important messages. The app receives copies of notifications through an automation in Shortcuts and delivers them by level: Loud, Now, Later and Quiet. This page explains what data that involves and where it is kept.</p>
   <p>Developer: Nurken Adilbek. Questions about data: <a href="mailto:hushpass.app@gmail.com">hushpass.app@gmail.com</a>.</p>
@@ -24,7 +24,7 @@
       <li>Everything the app receives is stored only on your iPhone.</li>
       <li>Hushpass has no accounts, servers, ads or third-party SDKs.</li>
       <li>Anonymous stats work only if you allow them. They tell us which screens and buttons you use. Notification text, names and app names are never included.</li>
-      <li>We do not sell or share your data.</li>
+      <li>We do not sell or share your data. The one exception: if you allowed anonymous stats, they are stored with PostHog.</li>
     </ul>
   </div>
 
@@ -36,6 +36,7 @@
     <li>settings: digest time, how long to keep messages, silence, reminders.</li>
   </ul>
   <p>Verification codes and passwords in notification text are replaced with dots by default, before anything is saved.</p>
+  <p>If you turned on Clear copies, the automation tells Hushpass the name of the app you opened. Hushpass uses it to remove its own copies from Notification Center. It does not save the name or send it anywhere, and keeps only the time the automation last ran.</p>
   <p>Copies are kept in the app's storage on your iPhone and protected by iOS encryption: they cannot be read until the iPhone is unlocked after it starts. If iCloud or computer backup is on, the app's data goes into the backup like any other app's data. Hushpass itself syncs nothing.</p>
 
   <h2>How long copies are kept</h2>
@@ -47,7 +48,7 @@
   <p>You can erase copies at any time: Settings → Feed → Erase history. If you delete the app, iOS deletes all its data. Nothing changes in the apps the notifications came from.</p>
 
   <h2>Network</h2>
-  <p>The app goes online to fetch icons of supported apps and, if you allowed it, to send anonymous stats (see below). For icons it makes a public request to the App Store catalog (itunes.apple.com) with the app's identifier, for example WhatsApp, and the country code of your App Store. The request contains no messages, names, contacts or device identifiers.</p>
+  <p>The app goes online to fetch icons of other apps and, if you allowed it, to send anonymous stats (see below). For icons it makes a public request to the App Store catalog (itunes.apple.com). The request holds the country code of your App Store and the identifiers of apps from the Hushpass list, for example WhatsApp, including the ones you connected. It contains no messages, names, contacts or device identifiers.</p>
   <p>Notification text is never sent to our servers (we have none) or to any third-party service, including AI services.</p>
 
   <h2>Anonymous stats</h2>
@@ -55,7 +56,8 @@
   <p>If you allowed them, the app sends events to PostHog (servers in the European Union), such as “connection reached the check”, “Pro opened from Search” or “subscription started”. Once a day it sends a summary: which tabs were opened, how many searches and taps on copies there were (roughly, for example “4–9”) and how many days ago the app was installed (also roughly). Each event holds only values from a fixed list, the app and iOS version, language, App Store country and plan (free or Pro).</p>
   <p>Never sent: notification text and titles, senders and chats, names of connected apps, search queries, the advertising identifier, your name and email.</p>
   <p>The stats ID is random and changes every time the app starts. It is not stored on the iPhone, so launches cannot be linked to each other or to you. Your location is not looked up from the IP address, and the address itself is not stored.</p>
-  <p>If you did not allow stats or turned them off, the app sends nothing.</p>
+  <p>PostHog processes these events on our behalf and, under its agreement with us, must protect them at least as well as this policy describes. They are kept for one year.</p>
+  <p>If you did not allow stats or turned them off, none are sent. We cannot find or delete events that were already sent, because nothing in them points to you.</p>
 
   <h2>Pro subscription</h2>
   <p>Apple handles the purchase through the App Store. We do not see your name, payment details or Apple Account. The app only asks the App Store whether Pro is active. You can manage or cancel the subscription in iPhone Settings: your name → Subscriptions.</p>
@@ -73,7 +75,7 @@
   <p>If this policy changes, we will update this page and the date at the top. We will mention significant changes in the App Store update notes.</p>
 
   <h2>Questions</h2>
-  <p>Write to <a href="mailto:hushpass.app@gmail.com">hushpass.app@gmail.com</a>. Your data is stored only on your iPhone, so we cannot view, export or delete it for you. You do that in the app.</p>
+  <p>Write to <a href="mailto:hushpass.app@gmail.com">hushpass.app@gmail.com</a>. Copies, rules and settings are stored only on your iPhone, so we cannot view, export or delete them for you. You do that in the app.</p>
 
   <footer><a href="../../">Hushpass</a> · <a href="../../support/en/">Support</a> · <a href="../">Русский</a></footer>
 </main>
